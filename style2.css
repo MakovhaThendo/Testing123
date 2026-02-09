@@ -1,0 +1,31 @@
+/* Make the page a vertical flex container and center everything */
+body {
+    display: flex;              /* enable Flexbox */
+    flex-direction: column;     /* stack header, main, section vertically */
+    align-items: center;        /* center horizontally */
+    justify-content: center;    /* center vertically */
+    min-height: 100vh;          /* take full screen height */
+    margin: 0;                  /* remove default body margin */
+    font-family: Arial, sans-serif; /* clean font */
+    background-color: #fff0f5;  /* light pink background */
+    color: #800000;             /* dark red text */
+    text-align: center;         /* center text in each element */
+}
+
+/* Add spacing and a soft background to blocks */
+header, main, section {
+    margin: 15px;               /* space around each block */
+    padding: 15px 25px;         /* space inside the block */
+    border-radius: 10px;        /* rounded corners */
+    background-color: #ffe6f0;  /* lighter pink for blocks */
+}
+
+/* Make header text bigger */
+header h1 {
+    font-size: 2.5em;
+}
+
+/* Make main and section text a bit bigger */
+main p, section p {
+    font-size: 1.5em;
+}
